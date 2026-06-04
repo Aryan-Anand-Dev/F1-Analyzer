@@ -1,8 +1,8 @@
-const BASE_URL = import.meta.env.VITE_API_BASE_URL;
+import API_BASE_URL from "./apiBase";
 
 export async function getRaces(season) {
   const response = await fetch(
-    `${BASE_URL}/api/races?season=${season}`
+    `${API_BASE_URL}/api/races?season=${season}`
   );
 
   if (!response.ok) {

@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import "../css/chatbot.css";
+import API_BASE_URL from "../services/apiBase";
 
 // Simple response cache to avoid repeated API calls
 const responseCache = new Map();
@@ -224,7 +225,7 @@ function Chatbot({ seasonData, driversData, teamsData }) {
     }
 
     try {
-      const response = await fetch("http://localhost:5000/api/chat", {
+      const response = await fetch(`${API_BASE_URL}/api/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ prompt })

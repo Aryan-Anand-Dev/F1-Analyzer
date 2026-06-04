@@ -2,7 +2,6 @@ import React from 'react';
 import { useNavigate } from "react-router-dom";
 import "../css/AnalyzerHome.css";
 
-// Import images (optional, since you're using CSS classes)
 import DriversImage from "../assets/images/drivers/drivers.jpg";
 import TeamsImage from "../assets/images/teams/teams.jpg";
 
@@ -21,7 +20,7 @@ function AnalyzerHome() {
         {/* Driver Card */}
         <div
           className="f1-card"
-          onClick={() => navigate("/drivers")}   // ✅ FIXED
+          onClick={() => navigate("/drivers")}   
         >
           <div className="card-image driver-img"></div>
 
@@ -41,7 +40,6 @@ function AnalyzerHome() {
         {/* Team Card */}
         <div
           className="f1-card reverse"
-          onClick={() => navigate("/teams")}   // ✅ FIXED
         >
           <div className="card-image team-img"></div>
 

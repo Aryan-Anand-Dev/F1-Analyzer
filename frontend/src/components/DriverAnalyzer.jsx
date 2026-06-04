@@ -1,6 +1,7 @@
 import { useSearchParams } from "react-router-dom";
 import "../css/driverAnalyzer.css";
 import { useState, useEffect } from "react";
+import API_BASE_URL from "../services/apiBase";
 import {
   LineChart,
   Line,
@@ -30,10 +31,10 @@ function DriverAnalyzer() {
         setLoading(true);
 
         const res1 = await fetch(
-          `http://localhost:5000/api/f1/${season}/drivers/${driver1}/results.json`
+          `${API_BASE_URL}/api/f1/${season}/drivers/${driver1}/results.json`
         );
         const res2 = await fetch(
-          `http://localhost:5000/api/f1/${season}/drivers/${driver2}/results.json`
+          `${API_BASE_URL}/api/f1/${season}/drivers/${driver2}/results.json`
         );
 
         const json1 = await res1.json();

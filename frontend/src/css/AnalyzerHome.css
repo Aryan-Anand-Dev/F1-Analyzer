@@ -65,8 +65,8 @@
   filter: grayscale(0%);
 }
 
-.driver-img { background-image: url('https://images.unsplash.com/photo-1533130061792-64b345e4a833?q=80&w=1000'); }
-.team-img { background-image: url('https://images.unsplash.com/photo-1599583161314-e0b6899166f2?q=80&w=1000'); }
+.driver-img { background-image: url('https://media.licdn.com/dms/image/v2/D4E12AQHSa49Q-R6aaA/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1690306161368?e=2147483647&v=beta&t=6WAX3wneIQXMwuEM1iiG83CVPK98IXY29IZuFdU--A0'); }
+.team-img { background-image: url('https://uk.rs-cdn.com/images/uwsxm-fb773/blog/d875f76c17c2a31fb79cd4fd9934abfa__c298/zoom668x375z100000cw668.jpg?etag=78f235b49bdbd9670eb822283d5d5fc7'); }
 
 /* Content */
 .card-content {
